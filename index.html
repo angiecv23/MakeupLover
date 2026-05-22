@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tienda de maquillaje online con ofertas, y variedad de productos. Envíos rápidos y atención personalizada."
+    />
+    <meta
+      name="keywords"
+      content="maquillaje, tienda online, ofertas, productos destacados, categorías, bases, labiales, correctores, sombras, brochas, rubores, envío rápido, atención personalizada"
+    />
+    <meta
+      property="og:title"
+      content="MakeupLover - Tu tienda de maquillaje online"
+    />
+    <meta
+      property="og:description"
+      content="Descubre las mejores ofertas y productos destacados en"
+    />
+    <meta property="og:image" content="img/logo.png" />
+    <meta property="og:url" content="https://www.tiendamakeuplover.com" />
+
+    <title>MakeupLover</title>
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- boxicons -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
+
+    <!-- bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- header -->
+    <header class="header">
+      <div class="header__container">
+        <div class="header__logo">
+          <img src="img/logo.png" alt="logo" />
+        </div>
+
+        <h1 class="header__title">MakeupLover</h1>
+      </div>
+
+      <!-- menu -->
+      <input type="checkbox" id="menu-toggle" class="header__checkbox" />
+      <label for="menu-toggle" class="header__menu-icon"> &#9776; </label>
+
+      <nav class="nav">
+        <ul class="nav__container">
+          <li class="nav__item">
+            <a href="#" class="nav__link"> Inicio </a>
+          </li>
+          <li class="nav__item">
+            <a href="#ofertas" class="nav__link"> Ofertas </a>
+          </li>
+          <li class="nav__item">
+            <a href="#destacados" class="nav__link"> Destacados </a>
+          </li>
+          <li class="nav__item">
+            <a href="#categorias" class="nav__link"> Categorías </a>
+          </li>
+          <li class="nav__item">
+            <a href="#novedades" class="nav__link"> Catálogo </a>
+          </li>
+          <li class="nav__item">
+            <a href="#contacto" class="nav__link"> Contacto </a>
+          </li>
+        </ul>
+
+        <label for="menu-toggle" class="nav__close"> &#215; </label>
+      </nav>
+
+      <div class="header__actions">
+        <button class="cart-btn">
+          <i class="bx bx-shopping-bag"></i>
+
+          <span id="cart-count"> 0 </span>
+        </button>
+        <button class="theme-toggle" onclick="toggleTheme()">
+          <i class="bx bx-moon"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- banner -->
+    <section class="banner">
+      <div id="bannerCarousel" class="carousel slide" data-bs-ride="false">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#bannerCarousel"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+
+          <button
+            type="button"
+            data-bs-target="#bannerCarousel"
+            data-bs-slide-to="1"
+          ></button>
+
+          <button
+            type="button"
+            data-bs-target="#bannerCarousel"
+            data-bs-slide-to="2"
+          ></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="img/banner1.webp"
+              class="banner__img"
+              alt="banner"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="carousel-item">
+            <img
+              src="img/banner2.webp"
+              class="banner__img"
+              alt="banner"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="carousel-item">
+            <img
+              src="img/banner3.webp"
+              class="banner__img"
+              alt="banner"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#bannerCarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#bannerCarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ofertas -->
+    <section class="ofertas" id="ofertas">
+      <h2 class="section-title">Ofertas Especiales</h2>
+
+      <div class="productos__container">
+        <button class="productos__arrow productos__arrow--left">
+          &#10094;
+        </button>
+
+        <div class="productos__slider">
+          <article class="product-card oferta-card">
+            <span class="oferta-badge"> -15% </span>
+            <img
+              class="product-card__img"
+              src="img/ofer_labiales.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Labiales Mate</h3>
+              <div class="oferta-precios">
+                <span class="precio-anterior"> S/18.90 </span>
+                <span class="precio-oferta"> S/15.90 </span>
+              </div>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product-card oferta-card">
+            <span class="oferta-badge"> -25% </span>
+            <img
+              class="product-card__img"
+              src="img/ofer_iluminadores.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Iluminador</h3>
+              <div class="oferta-precios">
+                <span class="precio-anterior"> S/25.90 </span>
+                <span class="precio-oferta"> S/19.40 </span>
+              </div>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product-card oferta-card">
+            <span class="oferta-badge"> -10% </span>
+            <img
+              class="product-card__img"
+              src="img/ofer_delineador.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Delineador Plumon</h3>
+              <div class="oferta-precios">
+                <span class="precio-anterior"> S/16.90 </span>
+                <span class="precio-oferta"> S/15.20 </span>
+              </div>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product-card oferta-card">
+            <span class="oferta-badge"> -20% </span>
+            <img
+              class="product-card__img"
+              src="img/ofer_corrector.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Corrector Liquido</h3>
+              <div class="oferta-precios">
+                <span class="precio-anterior"> S/39.90 </span>
+                <span class="precio-oferta"> S/31.90 </span>
+              </div>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product-card oferta-card">
+            <span class="oferta-badge"> -40% </span>
+            <img
+              class="product-card__img"
+              src="img/ofer_sombras.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Sombras Nude</h3>
+              <div class="oferta-precios">
+                <span class="precio-anterior"> S/49.90 </span>
+                <span class="precio-oferta"> S/29.90 </span>
+              </div>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+        </div>
+
+        <button class="productos__arrow productos__arrow--right">
+          &#10095;
+        </button>
+      </div>
+    </section>
+
+    <!-- destacados -->
+    <section class="destacados" id="destacados">
+      <h2 class="section-title">Productos Destacados</h2>
+
+      <div class="destacados__container">
+        <button class="productos__arrow destacados__arrow--left">
+          &#10094;
+        </button>
+
+        <div class="productos__slider destacados__slider">
+          <article class="product-card destacado-card">
+            <img
+              class="product-card__img"
+              src="img/producto1.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Máscara de pestañas</h3>
+              <p class="product-card__price">S/15.99</p>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product-card destacado-card">
+            <img
+              class="product-card__img"
+              src="img/producto2.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Set de Brochas</h3>
+              <p class="product-card__price">S/22.99</p>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product-card destacado-card">
+            <img
+              class="product-card__img"
+              src="img/producto3.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Polvo Compacto</h3>
+              <p class="product-card__price">S/18.99</p>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product-card destacado-card">
+            <img class="product-card__img" src="img/producto4.webp" alt="" />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Paleta de Sombras</h3>
+              <p class="product-card__price">S/18.99</p>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product-card destacado-card">
+            <img
+              class="product-card__img"
+              src="img/producto5.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Gloss</h3>
+              <p class="product-card__price">S/9.99</p>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product-card destacado-card">
+            <img
+              class="product-card__img"
+              src="img/producto6.webp"
+              alt=""
+              loading="lazy"
+            />
+            <div class="product-card__info">
+              <h3 class="product-card__title">Corrector Líquido</h3>
+              <p class="product-card__price">S/12.99</p>
+              <button class="custom-btn">Agregar</button>
+            </div>
+          </article>
+        </div>
+
+        <button class="productos__arrow destacados__arrow--right">
+          &#10095;
+        </button>
+      </div>
+    </section>
+
+    <!-- categorias -->
+    <section class="categorias" id="categorias">
+      <h2 class="section-title">Categorías</h2>
+
+      <div class="categorias__container">
+        <article class="categoria-card">
+          <img
+            src="img/cat_bases.webp"
+            alt=""
+            class="categoria-card__img"
+            loading="lazy"
+          />
+          <h3 class="categoria-card__title">Bases Mate</h3>
+        </article>
+
+        <article class="categoria-card">
+          <img
+            src="img/cat_labiales.webp"
+            alt=""
+            class="categoria-card__img"
+            loading="lazy"
+          />
+          <h3 class="categoria-card__title">Labiales</h3>
+        </article>
+
+        <article class="categoria-card">
+          <img
+            src="img/cat_correctores.webp"
+            alt=""
+            class="categoria-card__img"
+          />
+          <h3 class="categoria-card__title">Correctores</h3>
+        </article>
+
+        <article class="categoria-card">
+          <img
+            src="img/cat_sombras.webp"
+            alt=""
+            class="categoria-card__img"
+            loading="lazy"
+          />
+          <h3 class="categoria-card__title">Sombras</h3>
+        </article>
+
+        <article class="categoria-card">
+          <img
+            src="img/cat_brochas.webp"
+            alt=""
+            class="categoria-card__img"
+            loading="lazy"
+          />
+          <h3 class="categoria-card__title">Set de brochas</h3>
+        </article>
+
+        <article class="categoria-card">
+          <img
+            src="img/cat_rubores.webp"
+            alt=""
+            class="categoria-card__img"
+            loading="lazy"
+          />
+          <h3 class="categoria-card__title">Rubores</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- ultimos lanzamiento -->
+    <section class="novedades" id="novedades">
+      <h2 class="section-title">Últimos Lanzamientos</h2>
+
+      <div class="novedades__container">
+        <article class="product-card novedad-card">
+          <img
+            class="product-card__img"
+            src="img/nov_rizador.webp"
+            alt=""
+            loading="lazy"
+          />
+          <div class="product-card__info">
+            <h3 class="product-card__title">Corrector Líquido</h3>
+            <p class="product-card__price">S/29.99</p>
+            <button class="custom-btn">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product-card novedad-card">
+          <img
+            class="product-card__img"
+            src="img/nov_labiales.webp"
+            alt=""
+            loading="lazy"
+          />
+          <div class="product-card__info">
+            <h3 class="product-card__title">Brochas Premium</h3>
+            <p class="product-card__price">S/32.99</p>
+            <button class="custom-btn">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product-card novedad-card">
+          <img
+            class="product-card__img"
+            src="img/nov_primers.webp"
+            alt=""
+            loading="lazy"
+          />
+          <div class="product-card__info">
+            <h3 class="product-card__title">Rubor Rosado</h3>
+            <p class="product-card__price">S/18.50</p>
+            <button class="custom-btn">Agregar</button>
+          </div>
+        </article>
+
+        <article class="product-card novedad-card">
+          <img
+            class="product-card__img"
+            src="img/nov_rubores.webp"
+            alt=""
+            loading="lazy"
+          />
+          <div class="product-card__info">
+            <h3 class="product-card__title">Sombras Glam</h3>
+            <p class="product-card__price">S/44.90</p>
+            <button class="custom-btn">Agregar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- acerca de -->
+    <section class="about" id="about">
+      <div class="about__container">
+        <div class="about__content">
+          <h3 class="about__title">Sobre Nosotros</h3>
+
+          <p class="about__text">
+            En <strong>MakeupLover</strong> creemos que el maquillaje no solo
+            resalta tu belleza, también refleja tu esencia, confianza y estilo.
+          </p>
+
+          <p class="about__text">
+            Creamos una tienda inspirada en mujeres que aman experimentar,
+            expresarse y sentirse increíbles todos los días.
+          </p>
+
+          <div class="about__stats">
+            <div class="about__stat">
+              <h4>+500</h4>
+              <p>Clientes felices</p>
+            </div>
+
+            <div class="about__stat">
+              <h4>+120</h4>
+              <p>Productos beauty</p>
+            </div>
+
+            <div class="about__stat">
+              <h4>100%</h4>
+              <p>Calidad garantizada</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__media">
+          <div class="about__video">
+            <video autoplay muted loop playsinline>
+              <source src="video/banner.mp4" type="video/mp4" loading="lazy" />
+            </video>
+          </div>
+
+          <a href="#catalogo" class="custom-btn about__btn"> Ver catálogo </a>
+        </div>
+      </div>
+
+      <div class="about__features">
+        <div class="about__card">
+          <i class="bx bx-star"></i>
+          <h4>Alta Pigmentación</h4>
+          <p>Colores intensos y duraderos</p>
+        </div>
+
+        <div class="about__card">
+          <i class="bx bx-leaf"></i>
+          <h4>Fórmulas de Calidad</h4>
+          <p>Ingredientes suaves y seguros</p>
+        </div>
+
+        <div class="about__card">
+          <i class="bx bx-time-five"></i>
+          <h4>Larga Duración</h4>
+          <p>Makeup impecable por horas</p>
+        </div>
+
+        <div class="about__card">
+          <i class="bx bx-diamond"></i>
+          <h4>Acabado Profesional</h4>
+          <p>Brillo y acabado elegante</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer" id="contacto">
+      <div class="footer__container">
+        <div class="footer__contact">
+          <h3 class="footer__title">MakeupLover</h3>
+
+          <p>
+            Realza tu belleza con productos increíbles y descubre tu mejor
+            versión.
+          </p>
+
+          <p>
+            <i class="bx bx-envelope"></i>
+            tiendaMakeUpLover@acstudio.com
+          </p>
+
+          <p>
+            <i class="bx bx-phone"></i>
+            +51 980 923 914
+          </p>
+        </div>
+
+        <div class="footer__social">
+          <h3 class="footer__title">Redes Sociales</h3>
+
+          <ul class="footer__list">
+            <li>
+              <a href="#" class="footer__link">
+                <i class="bx bxl-facebook-circle"></i>
+                Facebook
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer__link">
+                <i class="bx bxl-instagram-alt"></i>
+                Instagram
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer__link">
+                <i class="bx bxl-tiktok"></i>
+                TikTok
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__bottom">
+          © 2026 MakeupLover — Todos los derechos reservados
+        </div>
+      </div>
+    </footer>
+
+    <!-- pedidos -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h2>Bolsa de compras</h2>
+
+        <button class="cart-close" id="closeCart">
+          <i class="bx bx-x"></i>
+        </button>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong>S/ 0.00</strong>
+        </div>
+
+        <button class="checkout-btn">Ir a pagar</button>
+      </div>
+    </aside>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/maquillaje.js"></script>
+  </body>
+</html>
